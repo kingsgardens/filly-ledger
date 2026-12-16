@@ -184,6 +184,9 @@
   .sold-banner .sold-detail{font-family:'IBM Plex Mono',monospace;}
   .sold-banner .pl.loss{color:#E8A0A8;}
   .sold-banner .pl.gain{color:#9FD3B0;}
+  .sold-banner.part{background:var(--green);}
+  .notice-banner{background:#F3DDDF;border:1px solid var(--oxblood);color:var(--oxblood);border-radius:6px;padding:8px 12px;font-size:0.82rem;line-height:1.4;}
+  .notice-banner b{font-family:'IBM Plex Mono',monospace;letter-spacing:0.06em;}
 
   details{margin-top:2px;}
   summary{cursor:pointer;font-size:0.78rem;text-transform:uppercase;letter-spacing:0.07em;color:var(--turf);font-weight:600;list-style:none;}
@@ -434,7 +437,8 @@ function seedFillies(){
     {
       id: 'seed-east-jabip', cohort: '2024',
       name: 'East Jabip (IRE)', sire: 'Mehmas', dam: 'Bandiuc Eile (IRE)', foaled: '2023-03-21',
-      price: 38968, ownership: 'Blue Bird Stables, Eclipse Thoroughbred Partners, and Ken T. Reimer (partnership)',
+      price: 38968, ownership: 'Blue Bird Stables, Eclipse Thoroughbred Partners, and Ken T. Reimer (partnership) \u2014 half sold to Eclipse Thoroughbred Partners',
+      shareSoldPct: 50, shareSoldPrice: 300000, shareSoldTo: 'Eclipse Thoroughbred Partners',
       sale: 'Goffs Orby Sale (GOFORY), Hip 100, Yearling — consigned by Boherguy Stud, bought by Blue Bird Stables',
       scores: { sire: 0, damSide: 0, cross: 0, market: 0 },
       notes: 'By Mehmas out of Bandiuc Eile (IRE), by New Approach (IRE). Trainer changed to Todd A. Pletcher as of her Aug 2026 form (previously Brian A. Lynch); regular rider Irad Ortiz Jr. (Luis Saez at Indy, Tyler Gaffalione at Ellis). Bred by J.S. Bolger. Best class achieved: stakes placed. Career: 6 starts, 2-1-0, $165,244 against a $38,968 yearling buy — well in the black. Progression: MSW win, then allowance win, then stakes company \u2014 5th in the Cleopatra (Black Type) as the favorite, 2nd in the Tepin (Listed) rallying from off the pace, 4th in the Pucker Up (Listed) after gate trouble, then first try in an actual Graded stakes \u2014 4th in the Lake Placid (Grade 2) at Saratoga.',
@@ -447,7 +451,8 @@ function seedFillies(){
         {date:'2026-08-02', text:'Ellis Park, Pucker Up S. presented by Ag Revolution (Listed), 1 1/8m turf — 4th, beaten 2 3/4 as the 1.72 favorite. Got fractious in the gate, re-cleared by a vet before loading; still set the pace and dueled gamely before yielding late to Bohemian.'},
         {date:'2026-08-16', text:'Work: Churchill Downs, 4F dirt, 48.00, breezing (ranked 6/52).'},
         {date:'2026-08-23', text:'Work: Saratoga, 4F dirt, 51.00, breezing (ranked 109/115), ahead of her stakes try.'},
-        {date:'2026-08-29', text:'Saratoga, Lake Placid S. (Grade 2), 1 1/16m turf — 4th. First try in a Graded stakes (previous stakes tries were Black Type/Listed). No workouts logged since.'}
+        {date:'2026-08-29', text:'Saratoga, Lake Placid S. (Grade 2), 1 1/16m turf — 4th. First try in a Graded stakes (previous stakes tries were Black Type/Listed). No workouts logged since.'},
+        {date:'2026-12-15', text:'Sold a 50% interest to Eclipse Thoroughbred Partners for $300,000 (entered in the ledger on this date; actual sale date not recorded).'}
       ],
       createdAt: 1756000000000
     },
@@ -476,14 +481,18 @@ function seedFillies(){
     {
       id: 'seed-weetamoo', cohort: '2024',
       name: 'Weetamoo (KY)', sire: 'Lexitonian', dam: 'Indian Princess', foaled: '2023-02-12',
-      price: 65000, ownership: 'Blue Bird Stables (partnership)',
+      price: 65000, ownership: 'Blue Bird Stables (partnership) \u2014 half sold to Eclipse Thoroughbred Partners',
+      shareSoldPct: 50, shareSoldPrice: 200000, shareSoldTo: 'Eclipse Thoroughbred Partners',
+      notice: 'Her 4/17 Keeneland win was disqualified after a post-race betamethasone positive (trainer Todd Pletcher: 7-day suspension, $1,000 fine). The $50,274 purse was forfeited.',
       sale: 'Fasig-Tipton July (FTKJUL), Hip 39, Yearling — consigned by Burleson Farms, bought by Blue Bird Stables',
       scores: { sire: 0, damSide: 0, cross: 0, market: 0 },
-      notes: 'By Lexitonian out of Indian Princess, by Indian Charlie. Trainer Todd A. Pletcher. Bred by Mercedes Stables LLC. Career: 2 starts, 1-0-0, $51,404 against a $65,000 yearling buy. Debuted on the dirt at Gulfstream (5th, bumped and tired late), then romped by 9 in a conditions-restricted maiden at Keeneland (for horses that sold or RNA\u2019d for $65,000 or less at their last auction) — a condition her own $65,000 sale price qualified her for.',
+      notes: 'By Lexitonian out of Indian Princess, by Indian Charlie. Trainer Todd A. Pletcher. Bred by Mercedes Stables LLC. Career as originally run: 2 starts, 1-0-0, $51,404 against a $65,000 yearling buy; after the 4/17 win was disqualified (betamethasone positive, Nov 2026 ruling) and its $50,274 purse forfeited, the official record is 0 wins with roughly $1,130 in earnings left. Debuted on the dirt at Gulfstream (5th, bumped and tired late), then romped by 9 in a conditions-restricted maiden at Keeneland (for horses that sold or RNA\u2019d for $65,000 or less at their last auction) — a condition her own $65,000 sale price qualified her for.',
       log: [
         {date:'2026-03-01', text:'Gulfstream Park, Maiden Special Weight, 1m dirt — career debut, 5th beaten 5 1/2 as the 2.30 second choice. Bumped at the break, tracked the pace four wide, tired in the stretch.'},
-        {date:'2026-04-17', text:'Keeneland, Maiden Special Weight, 7f dirt (restricted to $65,000-or-less sale horses) — first career win, drawing off by 9 as the 6.42 chance. Stalked three wide, took over around the turn and cruised home under a hand ride.'},
-        {date:'2026-09-20', text:'Status check: no workouts logged in the last 60 days as of this date — appears to be freshening/on the shelf since the April win, nothing pointing toward an imminent return.'}
+        {date:'2026-04-17', text:'Keeneland, Maiden Special Weight, 7f dirt (restricted to $65,000-or-less sale horses) — crossed the wire first (win later DISQUALIFIED, see 11/10 ruling), drawing off by 9 as the 6.42 chance. Stalked three wide, took over around the turn and cruised home under a hand ride.'},
+        {date:'2026-09-20', text:'Status check: no workouts logged in the last 60 days as of this date — appears to be freshening/on the shelf since the April win, nothing pointing toward an imminent return.'},
+        {date:'2026-11-10', text:'HISA/HIWU ruling: trainer Todd Pletcher accepts a 7-day suspension and $1,000 fine for betamethasone (Class C controlled substance) in the post-race sample from her 4/17 Keeneland win. Race result disqualified and the $50,274 purse forfeited.'},
+        {date:'2026-12-15', text:'Sold a 50% interest to Eclipse Thoroughbred Partners for $200,000 (entered in the ledger on this date; actual sale date not recorded).'}
       ],
       createdAt: 1758000000000
     }
@@ -577,9 +586,23 @@ function render(){
   content.innerHTML = `<div class="grid">${sorted.map((f,idx)=>cardHtml(f, sorted.length-idx)).join('')}</div>`;
 }
 
+function noticeHtml(f){
+  return f.notice ? `<div class="notice-banner"><b>NOTICE</b> \u2014 ${esc(f.notice)}</div>` : '';
+}
+
+function shareBannerHtml(f){
+  const sp = Number(f.shareSoldPrice)||0;
+  if(!sp) return '';
+  const cost = Number(f.price)||0;
+  const diff = sp - cost;
+  const pl = cost ? `<span class="pl ${diff<0?'loss':'gain'}">${diff<0?'\u2212':'+'}${fmtMoney(Math.abs(diff))} vs. full purchase price</span>` : '';
+  const pct = Number(f.shareSoldPct)||0;
+  return `<div class="sold-banner part"><span><b>${pct?pct+'% ':''}SOLD</b> ${esc(f.shareSoldTo?'to '+f.shareSoldTo:'')}</span><span class="sold-detail">${fmtMoney(sp)} ${pl}</span></div>`;
+}
+
 function soldBannerHtml(f){
   const sp = Number(f.soldPrice)||0;
-  if(!sp) return '';
+  if(!sp) return shareBannerHtml(f);
   const cost = Number(f.price)||0;
   const diff = sp - cost;
   const pl = cost ? `<span class="pl ${diff<0?'loss':'gain'}">${diff<0?'−':'+'}${fmtMoney(Math.abs(diff))} vs. cost</span>` : '';
@@ -607,6 +630,7 @@ function cardHtml(f, lotNum){
       <span class="price">${f.price ? fmtMoney(f.price) : 'Price n/a'}</span>
       <span class="ownership">${esc(f.ownership||'')}</span>
     </div>
+    ${noticeHtml(f)}
     ${soldBannerHtml(f)}
     ${f.notes?`<div class="notes-preview">${esc(f.notes)}</div>`:''}
     <details>
@@ -745,6 +769,12 @@ function openForm(id){
       </div>
       <div class="field"><label>Sale date</label><input type="date" id="fSoldDate" value="${f&&f.soldDate?esc(f.soldDate):''}"></div>
       <div class="two-col">
+        <div class="field"><label>Part of her sold (%) — if partial</label><input type="number" min="0" max="100" id="fShareSoldPct" value="${f&&f.shareSoldPct?f.shareSoldPct:''}"></div>
+        <div class="field"><label>Partial sale proceeds ($)</label><input type="number" id="fShareSoldPrice" value="${f&&f.shareSoldPrice?f.shareSoldPrice:''}"></div>
+      </div>
+      <div class="field"><label>Partial sale to</label><input id="fShareSoldTo" value="${f&&f.shareSoldTo?esc(f.shareSoldTo):''}"></div>
+      <div class="field"><label>Notice / alert (shows as a banner)</label><input id="fNotice" value="${f&&f.notice?esc(f.notice):''}"></div>
+      <div class="two-col">
         <div class="field"><label>Photo URL (optional)</label><input id="fPhoto" placeholder="images/hip000-photo.jpg" value="${f?esc(f.photo):''}"></div>
         <div class="field"><label>Pedigree image URL (optional)</label><input id="fPedigree" placeholder="images/hip000-pedigree.jpg" value="${f?esc(f.pedigree):''}"></div>
       </div>
@@ -798,6 +828,10 @@ async function submitForm(){
     soldPrice: Number(document.getElementById('fSoldPrice').value)||0,
     soldTo: document.getElementById('fSoldTo').value.trim(),
     soldDate: document.getElementById('fSoldDate').value,
+    shareSoldPct: Number(document.getElementById('fShareSoldPct').value)||0,
+    shareSoldPrice: Number(document.getElementById('fShareSoldPrice').value)||0,
+    shareSoldTo: document.getElementById('fShareSoldTo').value.trim(),
+    notice: document.getElementById('fNotice').value.trim(),
     photo: document.getElementById('fPhoto').value.trim(),
     pedigree: document.getElementById('fPedigree').value.trim(),
     notes: document.getElementById('fNotes').value.trim(),
