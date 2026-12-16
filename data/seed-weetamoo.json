@@ -1,0 +1,45 @@
+{
+  "id": "seed-weetamoo",
+  "cohort": "2024",
+  "name": "Weetamoo (KY)",
+  "sire": "Lexitonian",
+  "dam": "Indian Princess",
+  "foaled": "2023-02-12",
+  "price": 65000,
+  "ownership": "Blue Bird Stables (partnership) — half sold to Eclipse Thoroughbred Partners",
+  "shareSoldPct": 50,
+  "shareSoldPrice": 200000,
+  "shareSoldTo": "Eclipse Thoroughbred Partners",
+  "notice": "Her 4/17 Keeneland win was disqualified after a post-race betamethasone positive (trainer Todd Pletcher: 7-day suspension, $1,000 fine). The $50,274 purse was forfeited.",
+  "sale": "Fasig-Tipton July (FTKJUL), Hip 39, Yearling — consigned by Burleson Farms, bought by Blue Bird Stables",
+  "scores": {
+    "sire": 0,
+    "damSide": 0,
+    "cross": 0,
+    "market": 0
+  },
+  "notes": "By Lexitonian out of Indian Princess, by Indian Charlie. Trainer Todd A. Pletcher. Bred by Mercedes Stables LLC. Career as originally run: 2 starts, 1-0-0, $51,404 against a $65,000 yearling buy; after the 4/17 win was disqualified (betamethasone positive, Nov 2026 ruling) and its $50,274 purse forfeited, the official record is 0 wins with roughly $1,130 in earnings left. Debuted on the dirt at Gulfstream (5th, bumped and tired late), then romped by 9 in a conditions-restricted maiden at Keeneland (for horses that sold or RNA’d for $65,000 or less at their last auction) — a condition her own $65,000 sale price qualified her for.",
+  "log": [
+    {
+      "date": "2026-03-01",
+      "text": "Gulfstream Park, Maiden Special Weight, 1m dirt — career debut, 5th beaten 5 1/2 as the 2.30 second choice. Bumped at the break, tracked the pace four wide, tired in the stretch."
+    },
+    {
+      "date": "2026-04-17",
+      "text": "Keeneland, Maiden Special Weight, 7f dirt (restricted to $65,000-or-less sale horses) — crossed the wire first (win later DISQUALIFIED, see 11/10 ruling), drawing off by 9 as the 6.42 chance. Stalked three wide, took over around the turn and cruised home under a hand ride."
+    },
+    {
+      "date": "2026-09-20",
+      "text": "Status check: no workouts logged in the last 60 days as of this date — appears to be freshening/on the shelf since the April win, nothing pointing toward an imminent return."
+    },
+    {
+      "date": "2026-11-10",
+      "text": "HISA/HIWU ruling: trainer Todd Pletcher accepts a 7-day suspension and $1,000 fine for betamethasone (Class C controlled substance) in the post-race sample from her 4/17 Keeneland win. Race result disqualified and the $50,274 purse forfeited."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Sold a 50% interest to Eclipse Thoroughbred Partners for $200,000 (entered in the ledger on this date; actual sale date not recorded)."
+    }
+  ],
+  "createdAt": 1758000000000
+}
